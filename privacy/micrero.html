@@ -3,60 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- MICRERO: se publica en https://ervinfalabs.github.io/privacy/micrero.html (repo ervinfalabs/ErvinfaLabs.github.io, privacy/micrero.html).
+     Esa dirección está en Google Play, en la App Store y en Opciones del juego; #borrar es la de borrar los datos. No cambiar los id. -->
 <title>MICRERO – Política de privacidad</title>
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 16px; line-height: 1.6; color: #222; background: #fff; }
-  h1, h2, h3 { color: #a37b00; }
-  nav a { margin-right: 12px; }
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 16px 16px 60px; line-height: 1.6; color: #222; background: #fff; }
+  h1, h2, h3 { color: #856300; line-height: 1.25; }
+  h2 { margin-top: 2.2em; border-bottom: 2px solid #e0b000; }
+  nav a { display: inline-block; margin: 0 14px 6px 0; }
+  li { margin: .4em 0; }
 </style>
 </head>
 <body>
 <h1>MICRERO – Política de privacidad / Privacy Policy / Política de Privacidade</h1>
-<p><em>Última actualización: 18 de noviembre de 2026 · Desarrollador: Ervinfa Labs · Contacto: ervinfalabs@gmail.com</em></p>
+<p><em>Última actualización / Last updated: 7 de diciembre de 2026 / December 7, 2026 · Ervinfa Labs · <a href="mailto:ervinfalabs@gmail.com">ervinfalabs@gmail.com</a></em></p>
 <nav><a href="#es">Español</a><a href="#en">English</a><a href="#pt">Português</a><a href="#borrar">Borrar mis datos / Delete my data</a></nav>
 
+<section lang="es">
 <h2 id="es">Español</h2>
-<p>MICRERO es un juego de manejar micros (buses urbanos). Esta política explica qué datos usa y para qué.</p>
+<p>MICRERO es un juego de manejar micros (buses urbanos) para Android, iPhone y iPad, hecho por Ervinfa Labs, responsable de tus datos. Puedes jugar sin crear una cuenta.</p>
+
+<h3>Qué datos usa y para qué</h3>
 <ul>
-  <li><strong>Tu avance se guarda en tu teléfono.</strong> Plata del juego, micros desbloqueadas, mejoras, logros y opciones quedan en el almacenamiento del dispositivo.</li>
-  <li><strong>Copia en la nube (opcional).</strong> Si inicias sesión con Google Play Juegos, guardamos una copia de tu avance en Google Firebase (Firestore), asociada a un identificador de jugador, para que no lo pierdas al cambiar de teléfono. No pedimos tu correo, teléfono ni contraseña.</li>
-  <li><strong>Piques en vivo.</strong> Si juegas el modo en línea, tu rival ve tu nombre de jugador de Google Play Juegos y la micro que usas. Las movidas de la carrera se guardan en Firestore solo para jugarla.</li>
-  <li><strong>Anuncios.</strong> El juego es gratis y muestra videos con premio de Google AdMob solo cuando tú eliges verlos (por ejemplo, para desbloquear una micro). AdMob puede recopilar el identificador de publicidad del dispositivo, la dirección IP y datos de uso, como explica Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> y <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. Puedes restablecer o desactivar el ID de publicidad en los ajustes de Android.</li>
-  <li><strong>Compras dentro del juego.</strong> El juego ofrece una compra opcional (el «Pack Micrero»). El pago lo procesa Google Play: nosotros nunca vemos tu tarjeta, tu nombre ni tus datos de pago. Solo recibimos de Google Play la confirmación de que la compra se hizo, para entregarte su contenido y recuperarlo si cambias de teléfono. Los reembolsos se piden a Google Play.</li>
-  <li><strong>No vendemos tus datos</strong> ni los usamos para nada distinto de hacer funcionar el juego.</li>
-  <li><strong>Seguridad.</strong> Los datos viajan cifrados (HTTPS) y las reglas de Firestore permiten que cada jugador lea y escriba solo lo suyo.</li>
-  <li><strong>Menores.</strong> El juego no está dirigido a menores de 13 años y no recopila a sabiendas datos de niños.</li>
-  <li><strong>Cambios.</strong> Si esta política cambia, se actualizará esta página con su nueva fecha.</li>
+  <li><strong>Tu avance.</strong> La plata del juego, las micros, las mejoras, los logros y las opciones se guardan en tu equipo. Tus canciones de «Mi música» nunca salen de él.</li>
+  <li><strong>Tu cuenta (opcional).</strong> Si entras con Google Play Juegos, Google o Apple, guardamos una copia de tu avance en Google Firebase para que no lo pierdas. Firebase recibe un identificador y, según cómo entres, tu nombre y tu correo (con Apple puedes ocultarlo). Solo los usamos para reconocer tu cuenta: no te escribimos ni mostramos tu correo a otros jugadores. Nunca vemos tu contraseña.</li>
+  <li><strong>Tu nombre en el juego.</strong> En Android es el de Google Play Juegos. En iPhone y iPad es el que tú escribas; nunca mostramos tu nombre real de Apple o Google.</li>
+  <li><strong>Juego en línea.</strong> En los piques, las colleras y el ranking, los demás ven tu nombre en el juego, tu micro y tu puntaje. Para jugar juntos, los equipos intercambian sus direcciones IP, directamente o a través de nuestro servidor en Cloudflare. El ranking se agrupa por país, que se deduce del idioma y la zona horaria de tu equipo: no usamos tu ubicación.</li>
+  <li><strong>Micros con tu foto.</strong> La foto se recorta en tu equipo. Si tienes un pack, la imagen recortada puede respaldarse en tu cuenta y se envía a los jugadores con los que compartes una collera. No subas fotos con personas.</li>
+  <li><strong>Anuncios.</strong> Los videos con premio se muestran solo cuando tú eliges verlos. Los entrega Google AdMob y, en Android, también AppLovin y Unity. Pueden usar el identificador de publicidad, la dirección IP y datos de uso del equipo para mostrar y medir anuncios.</li>
+  <li><strong>Estadísticas.</strong> Google Analytics para Firebase nos muestra qué modos se juegan y cómo funciona el juego, con un identificador de la instalación, el tipo de equipo y el país aproximado.</li>
+  <li><strong>Compras.</strong> El pago lo procesa Google Play o la App Store: nunca vemos tu tarjeta. Recibimos la confirmación para entregarte lo que compraste y guardamos su código junto a tu identificador y tu nombre en el juego para detectar reembolsos.</li>
+  <li><strong>Errores.</strong> Si algo falla, el juego envía el mensaje del error, el modelo y la versión del sistema, sin tu nombre ni tu cuenta.</li>
 </ul>
 
+<h3>Permiso de seguimiento y anuncios personalizados</h3>
+<ul>
+  <li><strong>iPhone y iPad:</strong> antes de cargar anuncios, el juego te pide permiso para el seguimiento. Si dices que no, juegas igual y recibes anuncios menos personalizados. Lo cambias en Ajustes › Privacidad y seguridad › Rastreo.</li>
+  <li><strong>Android:</strong> puedes borrar o restablecer el identificador de publicidad en los ajustes de Google.</li>
+  <li><strong>Europa, Reino Unido y Suiza:</strong> donde la ley lo pide, el juego pregunta primero. Puedes cambiar tu respuesta en Opciones › Privacidad de anuncios.</li>
+</ul>
+
+<h3>Con quién se comparten</h3>
+<p>No vendemos tus datos por dinero. Los usan solo los servicios que hacen funcionar el juego, que pueden estar fuera de tu país: <a href="https://policies.google.com/privacy">Google</a> (Firebase, Analytics, AdMob, Google Play y tipos de letra), <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://legal.applovin.com/privacy/">AppLovin</a> y <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>. Los datos que usa la publicidad se rigen por las políticas de esas empresas.</p>
+
+<h3>Cuánto tiempo se guardan</h3>
+<ul>
+  <li><strong>Tu cuenta y tu avance:</strong> hasta que los elimines.</li>
+  <li><strong>Ranking diario:</strong> unos 3 días. <strong>Ranking de Google Play Juegos:</strong> lo administra Google.</li>
+  <li><strong>Partidas en línea:</strong> solo mientras se juegan o hasta la limpieza automática de las salas.</li>
+  <li><strong>Errores:</strong> unos 300 en nuestro registro; los nuevos reemplazan a los antiguos.</li>
+  <li><strong>Compras:</strong> mientras se necesiten para entregarlas, restaurarlas y revisar reembolsos.</li>
+</ul>
+
+<h3>Tus derechos y seguridad</h3>
+<p>Puedes pedirnos ver, corregir, borrar o recibir una copia de tus datos, u oponerte a su uso, en <a href="mailto:ervinfalabs@gmail.com">ervinfalabs@gmail.com</a>. También puedes reclamar ante la autoridad de protección de datos de tu país. Los datos viajan cifrados y solo tú puedes leer tu avance en la nube desde el juego.</p>
+<p><strong>Menores.</strong> El juego no está dirigido a menores de 13 años y no recopilamos sus datos a sabiendas. Si crees que tenemos datos de un niño, escríbenos y los borramos.</p>
+<p><strong>Cambios.</strong> Si esta política cambia, actualizaremos esta página y su fecha.</p>
+</section>
+
+<section lang="en">
 <h2 id="en">English</h2>
-<p>MICRERO is a city-bus driving game. This policy explains what data it uses and why.</p>
+<p>MICRERO is a city-bus driving game for Android, iPhone and iPad made by Ervinfa Labs, which is responsible for your data. You can play without an account.</p>
+
+<h3>What data it uses and why</h3>
 <ul>
-  <li><strong>Your progress is stored on your phone.</strong> In-game money, unlocked buses, upgrades, achievements and settings stay in the device storage.</li>
-  <li><strong>Cloud copy (optional).</strong> If you sign in with Google Play Games, a copy of your progress is stored in Google Firebase (Firestore), linked to a player identifier, so you don't lose it when you change phones. We never ask for your email, phone number or password.</li>
-  <li><strong>Live races.</strong> In the online mode your opponent sees your Google Play Games player name and the bus you use. Race inputs are stored in Firestore only to run the race.</li>
-  <li><strong>Ads.</strong> The game is free and shows Google AdMob rewarded videos only when you choose to watch one (e.g. to unlock a bus). AdMob may collect the device advertising ID, IP address and usage data as described by Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. You can reset or turn off the advertising ID in Android settings.</li>
-  <li><strong>In-app purchases.</strong> The game offers one optional purchase (the “Micrero Pack”). Payment is processed by Google Play: we never see your card, name or payment details. We only receive Google Play's confirmation that the purchase was made, to deliver its content and restore it if you change phones. Refunds are requested from Google Play.</li>
-  <li><strong>We do not sell your data</strong> or use it for anything other than running the game.</li>
-  <li><strong>Security.</strong> Data is sent encrypted (HTTPS) and Firestore rules let each player read and write only their own data.</li>
-  <li><strong>Children.</strong> The game is not directed at children under 13 and does not knowingly collect children's data.</li>
+  <li><strong>Your progress.</strong> In-game money, buses, upgrades, achievements and settings are stored on your device. Your own songs never leave it.</li>
+  <li><strong>Your account (optional).</strong> If you sign in with Google Play Games, Google or Apple, we keep a copy of your progress in Google Firebase so you don't lose it. Firebase receives an identifier and, depending on how you sign in, your name and email (with Apple you can hide it). We only use them to recognize your account: we don't email you or show your email to other players. We never see your password.</li>
+  <li><strong>Your name in the game.</strong> On Android it is your Google Play Games name. On iPhone and iPad it is the one you type; we never show your real Apple or Google name.</li>
+  <li><strong>Online play.</strong> In races, crews and the ranking, others see your in-game name, your bus and your score. To play together, devices exchange IP addresses, directly or through our server on Cloudflare. The ranking is grouped by country, worked out from your device's language and time zone: we don't use your location.</li>
+  <li><strong>Buses from your photo.</strong> The photo is cropped on your device. If you own a pack, the cropped picture may be backed up to your account and is sent to the players you share a crew with. Please don't use photos of people.</li>
+  <li><strong>Ads.</strong> Rewarded videos play only when you choose to watch one. They come from Google AdMob and, on Android, also AppLovin and Unity. They may use the advertising identifier, IP address and device usage data to show and measure ads.</li>
+  <li><strong>Statistics.</strong> Google Analytics for Firebase shows us which modes are played and how the game performs, with an installation identifier, device type and approximate country.</li>
+  <li><strong>Purchases.</strong> Google Play or the App Store processes the payment: we never see your card. We receive the confirmation to deliver what you bought, and we keep its code with your identifier and in-game name to detect refunds.</li>
+  <li><strong>Errors.</strong> If something fails, the game sends the error message, device model and system version, without your name or account.</li>
 </ul>
 
+<h3>Tracking permission and personalized ads</h3>
+<ul>
+  <li><strong>iPhone and iPad:</strong> before loading ads, the game asks for permission to track. If you say no, the game works the same and ads are less personalized. Change it in Settings › Privacy &amp; Security › Tracking.</li>
+  <li><strong>Android:</strong> you can delete or reset the advertising ID in your Google settings.</li>
+  <li><strong>Europe, the UK and Switzerland:</strong> where the law requires it, the game asks first. You can change your answer in the game's options, under ad privacy.</li>
+</ul>
+
+<h3>Who it is shared with</h3>
+<p>We don't sell your data for money. It is used only by the services that run the game, which may be outside your country: <a href="https://policies.google.com/privacy">Google</a> (Firebase, Analytics, AdMob, Google Play and fonts), <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://legal.applovin.com/privacy/">AppLovin</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>. Data used for advertising is governed by those companies' policies.</p>
+
+<h3>How long it is kept</h3>
+<ul>
+  <li><strong>Your account and progress:</strong> until you delete them.</li>
+  <li><strong>Daily ranking:</strong> about 3 days. <strong>Google Play Games leaderboard:</strong> managed by Google.</li>
+  <li><strong>Online matches:</strong> only while they are played or until rooms are cleaned up automatically.</li>
+  <li><strong>Errors:</strong> about 300 in our log; new ones replace old ones.</li>
+  <li><strong>Purchases:</strong> as long as needed to deliver and restore them and check refunds.</li>
+</ul>
+
+<h3>Your rights and security</h3>
+<p>You can ask us to see, correct, delete or receive a copy of your data, or object to its use, at <a href="mailto:ervinfalabs@gmail.com">ervinfalabs@gmail.com</a>. You can also complain to your country's data protection authority. Data is sent encrypted, and only you can read your cloud progress from the game.</p>
+<p><strong>Children.</strong> The game is not directed at children under 13 and we don't knowingly collect their data. If you think we hold a child's data, write to us and we will delete it.</p>
+<p><strong>Changes.</strong> If this policy changes, we will update this page and its date.</p>
+</section>
+
+<section lang="pt">
 <h2 id="pt">Português</h2>
+<p>MICRERO é um jogo de dirigir ônibus urbanos para Android, iPhone e iPad, feito pela Ervinfa Labs, responsável pelos seus dados. Você pode jogar sem criar uma conta.</p>
+
+<h3>Quais dados usa e para quê</h3>
 <ul>
-  <li><strong>Seu progresso fica no seu celular.</strong> Dinheiro do jogo, ônibus desbloqueados, melhorias e opções ficam no armazenamento do aparelho.</li>
-  <li><strong>Cópia na nuvem (opcional).</strong> Se você entrar com o Google Play Games, uma cópia do progresso é salva no Google Firebase (Firestore), ligada a um identificador de jogador. Não pedimos e-mail, telefone nem senha.</li>
-  <li><strong>Corridas ao vivo.</strong> No modo online, o rival vê seu nome do Google Play Games e o ônibus que você usa.</li>
-  <li><strong>Anúncios.</strong> O jogo é grátis e mostra vídeos premiados do Google AdMob só quando você escolhe assistir. O AdMob pode coletar o ID de publicidade, o IP e dados de uso, conforme a política do Google.</li>
-  <li><strong>Compras no jogo.</strong> Há uma compra opcional (o «Pack Micrero»), processada pelo Google Play. Nunca vemos seu cartão nem seus dados de pagamento; só recebemos a confirmação da compra para entregar e restaurar o conteúdo.</li>
-  <li><strong>Não vendemos seus dados.</strong> O jogo não é direcionado a menores de 13 anos.</li>
+  <li><strong>Seu progresso.</strong> Dinheiro do jogo, ônibus, melhorias, conquistas e opções ficam no seu aparelho. Suas músicas nunca saem dele.</li>
+  <li><strong>Sua conta (opcional).</strong> Se você entrar com Google Play Games, Google ou Apple, guardamos uma cópia do progresso no Google Firebase. O Firebase recebe um identificador e, conforme a forma de entrar, seu nome e e-mail (com a Apple você pode ocultá-lo). Só os usamos para reconhecer sua conta: não escrevemos para você nem mostramos seu e-mail. Nunca vemos sua senha.</li>
+  <li><strong>Seu nome no jogo.</strong> No Android é o do Google Play Games. No iPhone e iPad é o que você escrever; nunca mostramos seu nome real da Apple ou do Google.</li>
+  <li><strong>Jogo online.</strong> Nas corridas e no ranking, os outros veem seu nome no jogo, seu ônibus e sua pontuação. Para jogar juntos, os aparelhos trocam endereços IP, diretamente ou pelo nosso servidor na Cloudflare. O ranking é por país, deduzido do idioma e do fuso horário: não usamos sua localização.</li>
+  <li><strong>Ônibus com sua foto.</strong> A foto é recortada no seu aparelho. Se você tem um pacote, a imagem recortada pode ser salva na sua conta e é enviada aos jogadores com quem você joga. Não use fotos de pessoas.</li>
+  <li><strong>Anúncios.</strong> Os vídeos premiados só aparecem quando você escolhe. Vêm do Google AdMob e, no Android, também da AppLovin e da Unity. Podem usar o identificador de publicidade, o IP e dados de uso para mostrar e medir anúncios.</li>
+  <li><strong>Estatísticas.</strong> O Google Analytics para Firebase mostra quais modos são jogados e como o jogo funciona, com um identificador da instalação, o tipo de aparelho e o país aproximado.</li>
+  <li><strong>Compras.</strong> O pagamento é processado pelo Google Play ou pela App Store: nunca vemos seu cartão. Recebemos a confirmação para entregar a compra e guardamos seu código com seu identificador e seu nome no jogo para detectar reembolsos.</li>
+  <li><strong>Erros.</strong> Se algo falhar, o jogo envia a mensagem do erro, o modelo e a versão do sistema, sem seu nome nem sua conta.</li>
 </ul>
 
-<h2 id="borrar">Borrar mis datos / Delete my data</h2>
+<h3>Permissão de rastreamento e anúncios personalizados</h3>
+<ul>
+  <li><strong>iPhone e iPad:</strong> antes de carregar anúncios, o jogo pede permissão para o rastreamento. Se você recusar, joga igual e os anúncios são menos personalizados. Mude em Ajustes › Privacidade e Segurança › Rastreamento.</li>
+  <li><strong>Android:</strong> você pode apagar ou redefinir o ID de publicidade nas configurações do Google.</li>
+  <li><strong>Europa, Reino Unido e Suíça:</strong> onde a lei exige, o jogo pergunta antes. Você pode mudar a resposta nas opções do jogo, em privacidade de anúncios.</li>
+</ul>
+
+<h3>Com quem são compartilhados</h3>
+<p>Não vendemos seus dados por dinheiro. Só os usam os serviços que fazem o jogo funcionar, que podem estar fora do seu país: <a href="https://policies.google.com/privacy">Google</a> (Firebase, Analytics, AdMob, Google Play e fontes), <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://legal.applovin.com/privacy/">AppLovin</a> e <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a>. Os dados usados na publicidade seguem as políticas dessas empresas.</p>
+
+<h3>Por quanto tempo são guardados</h3>
+<ul>
+  <li><strong>Conta e progresso:</strong> até você apagá-los.</li>
+  <li><strong>Ranking diário:</strong> cerca de 3 dias. <strong>Ranking do Google Play Games:</strong> administrado pelo Google.</li>
+  <li><strong>Partidas online:</strong> só enquanto são jogadas ou até a limpeza automática das salas.</li>
+  <li><strong>Erros:</strong> cerca de 300 no nosso registro; os novos substituem os antigos.</li>
+  <li><strong>Compras:</strong> enquanto forem necessárias para entregá-las, restaurá-las e verificar reembolsos.</li>
+</ul>
+
+<h3>Seus direitos e segurança</h3>
+<p>Você pode pedir para ver, corrigir, apagar ou receber uma cópia dos seus dados, ou se opor ao uso, em <a href="mailto:ervinfalabs@gmail.com">ervinfalabs@gmail.com</a>, e reclamar à autoridade de proteção de dados do seu país. Os dados viajam criptografados e só você pode ler seu progresso na nuvem pelo jogo.</p>
+<p><strong>Menores.</strong> O jogo não é dirigido a menores de 13 anos e não coletamos seus dados conscientemente. Se você acha que temos dados de uma criança, escreva e nós os apagamos.</p>
+<p><strong>Mudanças.</strong> Se esta política mudar, atualizaremos esta página e a data.</p>
+</section>
+
+<h2 id="borrar">Borrar mis datos / Delete my data / Apagar meus dados</h2>
 <ol>
-  <li><strong>En el juego / In the game:</strong> Opciones → «Borrar mi avance» borra tu avance en el teléfono y en la nube. / Options → “Borrar mi avance” deletes your progress on the phone and in the cloud.</li>
-  <li><strong>Por correo / By email:</strong> escribe a <a href="mailto:ervinfalabs@gmail.com?subject=MICRERO%20-%20borrar%20mis%20datos">ervinfalabs@gmail.com</a> con el asunto «MICRERO – borrar mis datos» y tu nombre de Google Play Juegos. Borramos tu copia en la nube y tus datos de piques en un plazo de 30 días. / write to ervinfalabs@gmail.com with the subject “MICRERO – delete my data” and your Google Play Games name; we delete your cloud copy and race data within 30 days.</li>
-  <li><strong>Desinstalar / Uninstall:</strong> borra todo lo guardado en el teléfono. / removes everything stored on the phone.</li>
+  <li><strong>En el juego / In the game / No jogo:</strong> Opciones › Más › <strong>«Eliminar mi cuenta»</strong> borra tu cuenta, tu avance y tus mods de la nube. / Options › More › <strong>“Delete my account”</strong> deletes your account, progress and mods from the cloud. / Em Opções, <strong>excluir minha conta</strong> apaga sua conta, progresso e mods da nuvem.</li>
+  <li><strong>Por correo / By email / Por e-mail:</strong> <a href="mailto:ervinfalabs@gmail.com?subject=MICRERO%20-%20borrar%20mis%20datos">ervinfalabs@gmail.com</a>. Dinos tu nombre en el juego y cómo entras (Play Juegos, Google o Apple), y si uniste dos cuentas, para borrar ambas. Lo hacemos dentro de 30 días. / Tell us your in-game name and how you sign in, and whether you joined two accounts, so we delete both. We do it within 30 days. / Diga seu nome no jogo, como você entra e se uniu duas contas. Fazemos em até 30 dias.</li>
+  <li><strong>Desinstalar / Uninstall:</strong> borra el juego y sus datos de ese equipo, pero no la copia en la nube. / removes the game and its data from that device, but not the cloud copy. / remove o jogo e os dados do aparelho, mas não a cópia na nuvem.</li>
 </ol>
+<p>Podemos conservar el registro de una compra para revisar reembolsos y cumplir la ley. / We may keep a purchase record to check refunds and comply with the law. / Podemos manter o registro de uma compra para verificar reembolsos e cumprir a lei.</p>
 </body>
 </html>
